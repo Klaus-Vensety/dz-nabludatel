@@ -38,6 +38,7 @@ public class Main {
         webServer.setMemoryUsage(72.4);
         System.out.println();
 
+
         System.out.println("Демонстрация завершена. Проверьте файл metrics.csv для истории CPU.");
     }
 }
